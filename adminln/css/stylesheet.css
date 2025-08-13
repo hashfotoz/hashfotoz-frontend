@@ -1,0 +1,29 @@
+.page_numbers ul {
+	margin: 0 auto;
+	list-style-type:none;
+	padding: 0px;
+	text-align: center;
+}
+.page_numbers li {
+	display: inline;
+	float: left;
+	margin:1px;
+	background: #ccd5df;
+	width:51px;
+}
+.page_numbers li.current {
+	text-align: center;
+}
+.page_numbers li a {
+	background: #ccd5df;
+	border: 1px solid #ccd5df;
+	padding: 1px;
+	text-decoration: none;
+	color :#000000;
+	font:10px verdana, sans-serif;
+	display:block;
+}
+.page_numbers a.current, .page_numbers li a:hover {
+	background: #FFF;
+	color: #000000;
+}
